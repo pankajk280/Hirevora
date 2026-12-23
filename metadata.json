@@ -1,0 +1,6 @@
+{
+  "name": "JobPilot",
+  "description": "Your AI-Powered Career Companion — Discover relevant jobs, understand your match, and manage applications across India and global markets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
